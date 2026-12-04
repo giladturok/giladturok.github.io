@@ -26,7 +26,7 @@ latest_posts:
 
 Hi :wave:, I'm Gilad. I'm a Computer Science PhD student at **Cornell University** :bear: :aerial_tramway:, supported by the **NSF Graduate Research Fellowship**. I am fortunate to be advised by professors [Chris De Sa](https://www.cs.cornell.edu/~cdesa/) and [Volodymyr Kuleshov](https://www.cs.cornell.edu/~kuleshov/). I am broadly interested in generative modeling, post-training, AI4Science, and ML systems.
 
-My research focuses on **diffusion and flow-based language models** that frame generation as iteratively transporting noise to data, rather than next-token prediction. This unlocks capabilities beyond autoregressive models: parallel and any-order generation, token revision, and finer control. I study how to leverage these properties -- across pre-training, post-training and inference -- to make language generation more efficient, scalable, and aligned.
+My current research focuses on **diffusion and flow-based language models** that frame generation as iteratively transporting noise to data, rather than next-token prediction. This unlocks capabilities beyond autoregressive models: parallel and any-order generation, token revision, and finer control. I study how to leverage these properties -- across pre-training, post-training and inference -- to make language generation more efficient, scalable, and aligned.
 
 <!-- My research explores:
 
@@ -34,6 +34,6 @@ My research focuses on **diffusion and flow-based language models** that frame g
 - **Inference:** few-step generation (flow maps) and speculative decoding
 - **Post-training:** RL-based fine-tuning and test-time scaling -->
 
-Previously, I've spent time at **Adobe Research**, **Uber**, and the **Flatiron Institute** (Simons Foundation). I graduated from **Columbia University** :lion: with a BA in Applied Mathematics. Beyond research, I enjoy comedy shows, anything outdoors, and the gym. Reach out if you'd like to collaborate or just chat!
+Previously, I've spent time at **Adobe Research**, **Uber**, and the **Flatiron Institute**. I graduated from **Columbia University** :lion: with a BA in Applied Mathematics. Beyond research, I enjoy comedy shows, anything outdoors, and the gym. Reach out if you'd like to collaborate or just chat!
 
 :mega: **I'm seeking a summer 2027 research internship.** Please be in touch if there's a good fit.
