@@ -36,4 +36,4 @@ Hi :wave:, I'm Gilad. I'm a Computer Science PhD student at **Cornell University
 
 Previously, I've spent time at **Adobe Research**, **Uber**, and the **Flatiron Institute**. I graduated from **Columbia University** :lion: with a BA in Applied Mathematics. Reach out if you'd like to collaborate or just chat!
 
-:mega: **I'm seeking a summer 2027 research internship.** Please be in touch if there is a good fit.
+:mega: **I'm seeking a summer 2027 internship.** Please be in touch if there is a good fit.
