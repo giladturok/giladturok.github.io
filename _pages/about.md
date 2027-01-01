@@ -26,7 +26,7 @@ latest_posts:
 
 Hi :wave:, I'm Gilad. I'm a Computer Science PhD student at **Cornell University** :bear: :aerial_tramway:, supported by the **NSF Graduate Research Fellowship**. I am fortunate to be advised by Professors [Chris De Sa](https://www.cs.cornell.edu/~cdesa/) and [Volodymyr Kuleshov](https://www.cs.cornell.edu/~kuleshov/).
 
-I am broadly interested in foundation model training and inference across generative modeling, post-training, and ML systems. My current research focuses on diffusion and flow-based language models.
+I am broadly interested in generative modeling, post-training, and ML systems for foundation model training and inference. My current research focuses on diffusion and flow-based language models.
 
 <!-- My current research focuses on **diffusion and flow-based language models** that frame text generation as iteratively transporting noise to data, rather than next-token prediction. This unlocks capabilities beyond autoregressive models: parallel decoding, any-order generation, token revision, and fine-grained control. I study how to leverage these properties — across pre-training, post-training, and inference — to make language models more efficient, scalable, and aligned. -->
 
